@@ -98,4 +98,7 @@ MIT. See LICENSE file.
 
 ## Author
 
+**Piotr Bujanowski**  
+FlowSiteDev
+
 Maintained for a real Windows dev workstation profile with Laragon, Cursor, and Docker Desktop.
